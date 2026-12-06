@@ -2,15 +2,22 @@
   "name": "zach-bernard-personal-website",
   "version": "1.0.0",
   "scripts": {
-    "build": "vite build",
+    "build": "tsc && vite build",
     "indie:new": "node scripts/create-indie-post.mjs",
     "indie:publish": "node scripts/generate-indie-posts.mjs",
-    "indie:publish:watch": "node --watch scripts/generate-indie-posts.mjs"
+    "indie:publish:watch": "node --watch scripts/generate-indie-posts.mjs",
+    "dev": "vite",
+    "preview": "vite preview"
   },
   "dependencies": {
-    "three": "^0.166.0"
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "vite": "^5.3.2"
+    "vite": "^5.3.2",
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.5.4",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0"
   }
 }

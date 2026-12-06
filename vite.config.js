@@ -1,17 +1,18 @@
 import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
 
 export default defineConfig({
-  base: './', // Ensures correct asset paths
+  plugins: [react()],
+  base: '/',
   build: {
-    outDir: 'dist', // Output directory
-    assetsDir: 'static', // Static assets directory
+    outDir: 'dist',
+    assetsDir: 'static',
     rollupOptions: {
       input: {
         main: 'index.html',
         blog: './blog/index.html',
         weddingblog: './blog-post1/index.html',
-        pdf: './public/ZachBernardResume.pdf'
       },
-    }
+    },
   },
 });

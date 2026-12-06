@@ -36,15 +36,10 @@ function loadFixedMenu() {
     <div class="ui large top fixed hidden menu">
         <div class="ui container">
             <a href="/" class="item">Home</a>
-            <a href="/#about" class="item">About Me</a>
+            <a href="/#about" class="item">About</a>
             <a href="/#experience" class="item">Experience</a>
-            <a href="/#skills" class="item">Skills</a>
+            <a href="/#projects" class="item">Projects</a>
             <a href="/blog" class="item">Blog Posts</a>
-            <div class="right menu">
-                <div class="item">
-                    <a href="./ZachBernardResume.pdf" download class="ui primary button">Download Resume</a>
-                </div>
-            </div>
         </div>
     </div>`;
 }
@@ -54,15 +49,10 @@ function loadSecondaryMenu() {
     return `
     <div class="ui large secondary inverted pointing menu">
         <a href="/" class="item">Home</a>
-        <a href="/#about" class="item">About Me</a>
+        <a href="/#about" class="item">About</a>
         <a href="/#experience" class="item">Experience</a>
-        <a href="/#skills" class="item">Skills</a>
+        <a href="/#projects" class="item">Projects</a>
         <a href="/blog" class="item">Blog Posts</a>
-        <div class="right menu">
-            <div class="item">
-                <a href="./ZachBernardResume.pdf" download class="ui primary button">Download Resume</a>
-            </div>
-        </div>
     </div>`;
 }
 
@@ -76,7 +66,6 @@ function loadFooter() {
                     <h4 class="ui inverted header">Contact</h4>
                     <p>Zach Bernard </p>
                     <p>bernardzach00@gmail.com </p>
-                    <p>(270) 585-7616 </p>
                 </div>
             </div>
         </div>
@@ -197,11 +186,10 @@ document.addEventListener('DOMContentLoaded', () => {
     function loadMobileMenuContent() {
         mobileMenu.innerHTML = `
             <a href="/" class="item">Home</a>
-            <a href="/#about" class="item">About Me</a>
+            <a href="/#about" class="item">About</a>
             <a href="/#experience" class="item">Experience</a>
-            <a href="/#resume" class="item">Resume</a>
+            <a href="/#projects" class="item">Projects</a>
             <a href="/blog" class="item">Blog Posts</a>
-            <a href="./ZachBernardResume.pdf" download>Download Resume</a>
         `;
     }
 
