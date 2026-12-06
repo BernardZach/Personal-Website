@@ -25,7 +25,15 @@
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 72px; }
-body { margin: 0; background: var(--bg); color: var(--text); }
+html { background: var(--bg); }
+body { margin: 0; color: var(--text); }
+.starfield {
+  position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: -2; pointer-events: none; color: var(--accent);
+  /* thinner sky behind the reading column so stars never compete with text */
+  --edge: max(0px, calc((100vw - 860px) / 2));
+  -webkit-mask-image: linear-gradient(to right, #000 calc(var(--edge) - 40px), rgba(0,0,0,.3) calc(var(--edge) + 60px), rgba(0,0,0,.3) calc(100vw - var(--edge) - 60px), #000 calc(100vw - var(--edge) + 40px));
+          mask-image: linear-gradient(to right, #000 calc(var(--edge) - 40px), rgba(0,0,0,.3) calc(var(--edge) + 60px), rgba(0,0,0,.3) calc(100vw - var(--edge) - 60px), #000 calc(100vw - var(--edge) + 40px));
+}
 a { color: var(--accent); text-underline-offset: 3px; }
 a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }

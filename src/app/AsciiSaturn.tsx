@@ -8,11 +8,12 @@ import * as ringedPlanet from 'ascii-magic-art/pieces/ringed-planet.js';
 import { KEYS } from 'ascii-magic-art/lib/kit.js';
 
 // "Ringed Gas Giant" from ascii-magic.com, drawn as a one-colour halftone in
-// the site accent. The piece paints a dark sky behind the planet; its first
-// eight palette entries are that sky, so those cells are blanked out of every
-// frame and the planet floats on the page instead of in a dark box.
+// the site accent. The piece paints a dark sky and its own stars behind the
+// planet (its first 8 + 2 palette entries); those cells are blanked out of
+// every frame so the planet floats in the site-wide <Starfield /> instead of
+// in a box of its own.
 const piece = ringedPlanet;
-const SKY_ENTRIES = 8;
+const SKY_ENTRIES = 10;
 const SKY = new Set<string>(Array.from({ length: SKY_ENTRIES }, (_, i) => KEYS[i]));
 
 type Frame = { text: string; color: string };

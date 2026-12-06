@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import AsciiSaturn from './AsciiSaturn';
+import Starfield from './Starfield';
 import {
   about, education, experience, featured, offTheClock, profile, projects, writing, type Project,
 } from './content';
@@ -67,6 +68,7 @@ export default function App() {
 
   return (
     <>
+      <Starfield />
       <header className="topbar">
         <div className="wrap topbar-inner">
           <nav aria-label="Sections">
