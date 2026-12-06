@@ -33,7 +33,7 @@ export const experience: Job[] = [
   {
     title: 'Business Solutions Developer',
     org: 'CSI',
-    dates: 'Nov 2025 – Present',
+    dates: 'Dec 2025 – Present',
     points: [
       { text: 'Lead AI agent development for customer support. Built two production agents in Microsoft Copilot Studio — one handles 1,000–2,000 support cases a day, the other serves a specialized support channel — and support several more.' },
       { text: 'Wrote JavaScript/HTML web resources in Dynamics 365 that bring the agent into support staff’s day-to-day workflow.' },
@@ -45,7 +45,7 @@ export const experience: Job[] = [
     org: 'Boyle Digital',
     dates: 'Aug 2024 – Feb 2026',
     points: [
-      { text: 'Sole developer on 8+ client websites for a Lexington marketing agency, owning each project from client spec to delivery.' },
+      { text: 'Built 8+ client websites for a Lexington marketing agency, as the only developer on most of them, owning each project from client spec to delivery.' },
       { text: 'React, TypeScript, and Tailwind on Vercel — including a JSON-driven job-listing system and a multi-page site with client-editable content for a regional gas-station chain.' },
     ],
   },
@@ -80,7 +80,7 @@ export const featured: Project[] = [
     kicker: 'Cofounder · Frontend engineer · Live SaaS',
     href: 'https://www.flybythebook.com',
     blurb: [
-      'It started when an aircraft owner came to us frustrated that the flight-logging tool he relied on had stopped being supported. Owners who use a plane for business have to prove it to the IRS at year end (Section 280F), and doing that from paper logbooks is miserable.',
+      'It started when an aircraft owner came to us frustrated with a flight-logging tool that was no longer supported. Owners who use a plane for business have to back that use up for the IRS (Section 280F), and the records behind it are tedious to keep.',
       'FlyByTheBook tracks aircraft, passengers (business vs. personal), and every flight’s route, distance, IFR/VFR status, and Hobbs time, then turns it into the documentation an accountant needs. I own the React/TypeScript frontend end to end, built with a deliberately retro, golden-age-of-aviation look. My cofounder built the AWS serverless backend.',
     ],
     highlights: [
@@ -99,7 +99,7 @@ export const featured: Project[] = [
     ],
     highlights: [
       'Title gates cut a 37,000-listing backlog to the ~5,600 actually worth scoring — about $13 to score all of it',
-      'Caught a silent failure: an expired API key had been failing quietly for months, so runs now fail loudly instead of reporting success',
+      'Caught a silent failure: an invalid API key had been failing quietly for months, so runs now fail loudly instead of reporting success',
       'React dashboard with live run progress; Docker Compose deploy on my home server',
     ],
     tags: ['FastAPI', 'React', 'TypeScript', 'Claude API', 'SQLAlchemy', 'Docker'],
@@ -122,7 +122,7 @@ export const projects: Project[] = [
   {
     name: 'Client websites',
     kicker: 'Boyle Digital',
-    blurb: ['Eight-plus production sites for small businesses — scoped, built, launched, and handed off solo.'],
+    blurb: ['Eight-plus production sites for small businesses, most of them solo — scoped, built, launched, and handed off.'],
     tags: ['React', 'TypeScript', 'Tailwind', 'Vercel'],
   },
 ];
