@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import AsciiField from './AsciiField';
 import {
   about, education, experience, featured, offTheClock, profile, projects, writing, type Project,
 } from './content';
@@ -68,7 +69,6 @@ export default function App() {
     <>
       <header className="topbar">
         <div className="wrap topbar-inner">
-          <a href="#top" className="brand" aria-label="Back to top">zb<span className="cursor">_</span></a>
           <nav aria-label="Sections">
             {nav.map((n) => <a key={n.href} href={n.href}>{n.label}</a>)}
           </nav>
@@ -77,12 +77,13 @@ export default function App() {
 
       <main id="top">
         <section className="hero">
+          <AsciiField />
           <div className="wrap hero-inner">
             <img className="avatar" src={profile.photo} alt={`Photo of ${profile.name}`} width={120} height={120} />
             <div>
               <p className="status"><span className="dot" aria-hidden="true" />Currently: {profile.currently}</p>
               <h1>
-                Hi, I’m <span className="name">{profile.name.split(' ')[0]}</span>.
+                Hi, I’m {profile.name.split(' ')[0]}.
               </h1>
               <p className="headline">{profile.headline}.</p>
               <p className="stack">{profile.stack.join(' · ')}</p>
