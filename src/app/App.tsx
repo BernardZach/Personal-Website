@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import AsciiPlanet from './AsciiPlanet';
+import AsciiSaturn from './AsciiSaturn';
 import {
   about, education, experience, featured, offTheClock, profile, projects, writing, type Project,
 } from './content';
@@ -78,7 +78,7 @@ export default function App() {
       <main id="top">
         <section className="hero">
           <div className="wrap hero-inner">
-            <AsciiPlanet />
+            <AsciiSaturn />
             <img className="avatar" src={profile.photo} alt={`Photo of ${profile.name}`} width={120} height={120} />
             <div>
               <p className="status"><span className="dot" aria-hidden="true" />Currently: {profile.currently}</p>
