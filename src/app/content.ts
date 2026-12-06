@@ -1,10 +1,11 @@
 // All site copy lives here so updates don't require touching layout code.
 // Keep this in sync with LinkedIn and the resume.
 
-import photo from '../../static/wedding-pic.jpg';
+import photo from '../../static/profile-480.jpg';
 
 export const profile = {
   name: 'Zach Bernard',
+  currently: 'Leading AI agent work at CSI',
   headline: 'Software engineer building AI agents in production',
   stack: ['Python', 'TypeScript', 'React'],
   photo,
@@ -63,29 +64,74 @@ export const experience: Job[] = [
   },
 ];
 
-export type Project = { name: string; blurb: string; tags: string[]; href?: string };
+export type Project = {
+  name: string;
+  kicker: string;
+  blurb: string[];
+  highlights?: string[];
+  tags: string[];
+  href?: string;
+};
+
+// Featured projects get the long-form treatment.
+export const featured: Project[] = [
+  {
+    name: 'FlyByTheBook',
+    kicker: 'Cofounder · Frontend engineer · Live SaaS',
+    href: 'https://www.flybythebook.com',
+    blurb: [
+      'It started when an aircraft owner came to us frustrated that the flight-logging tool he relied on had stopped being supported. Owners who use a plane for business have to prove it to the IRS at year end (Section 280F), and doing that from paper logbooks is miserable.',
+      'FlyByTheBook tracks aircraft, passengers (business vs. personal), and every flight’s route, distance, IFR/VFR status, and Hobbs time, then turns it into the documentation an accountant needs. I own the React/TypeScript frontend end to end, built with a deliberately retro, golden-age-of-aviation look. My cofounder built the AWS serverless backend.',
+    ],
+    highlights: [
+      'Live with paying customers',
+      'Delegated access: owners invite pilots as free, logging-only accounts — the feature that drove early adoption',
+      'Tiered pricing: owner subscriptions, free invited pilots, and a standalone pilot logbook',
+    ],
+    tags: ['React', 'TypeScript', 'Product design'],
+  },
+  {
+    name: 'Scout',
+    kicker: 'Solo project · Full stack + LLM',
+    blurb: [
+      'I built Scout to run my own job search like an engineering problem. Every night it pulls listings from Greenhouse, Lever, Ashby, and SmartRecruiters for a watchlist of thousands of companies, then normalizes and dedupes them.',
+      'Listings go through two tiers: a free rule-based prefilter (stack, title, seniority, location), then Claude scoring of the survivors against my profile, with structured output and a written rationale for every score. Every decision is stored with its reasons, every run tracks token cost, and a hard per-run cap keeps a big backlog from becoming a big bill. Nothing auto-applies — it’s a tool for a human to review, not a bot.',
+    ],
+    highlights: [
+      'Title gates cut a 37,000-listing backlog to the ~5,600 actually worth scoring — about $13 to score all of it',
+      'Caught a silent failure: an expired API key had been failing quietly for months, so runs now fail loudly instead of reporting success',
+      'React dashboard with live run progress; Docker Compose deploy on my home server',
+    ],
+    tags: ['FastAPI', 'React', 'TypeScript', 'Claude API', 'SQLAlchemy', 'Docker'],
+  },
+];
 
 export const projects: Project[] = [
   {
-    name: 'Scout',
-    blurb: 'A self-hosted data pipeline that pulls thousands of listings nightly from four public APIs, filters them with rules, and ranks what’s left with Claude — with per-run cost tracking and an audit trail for every decision.',
-    tags: ['FastAPI', 'React', 'TypeScript', 'Claude API', 'SQLite', 'Docker'],
-  },
-  {
     name: 'Self-hosted infrastructure',
-    blurb: 'A Proxmox home server running a dozen containerized services, with a Prometheus, Grafana, and Alertmanager monitoring stack and secure remote access over Tailscale.',
+    kicker: 'Homelab',
+    blurb: ['A Proxmox home server running a dozen containerized services — photos, media, a Minecraft server — with a Prometheus, Grafana, and Alertmanager monitoring stack and remote access over Tailscale.'],
     tags: ['Proxmox', 'Docker Compose', 'Prometheus', 'Grafana'],
   },
   {
     name: 'Temi robot revival',
-    blurb: 'Turned an idle office robot into a demo of hospital rounds: Android navigation app, live video to a lobby display, and real-time fall detection with pose estimation and YOLO.',
+    kicker: 'UK Center for Applied AI',
+    blurb: ['Turned an idle office robot into a demo of hospital rounds: an Android navigation app, live video to a lobby display, and real-time fall detection with pose estimation and YOLO.'],
     tags: ['Android', 'Computer vision', 'YOLO', 'OpenCV'],
   },
   {
     name: 'Client websites',
-    blurb: 'Eight-plus production sites for small businesses — built, launched, and handed off solo.',
+    kicker: 'Boyle Digital',
+    blurb: ['Eight-plus production sites for small businesses — scoped, built, launched, and handed off solo.'],
     tags: ['React', 'TypeScript', 'Tailwind', 'Vercel'],
   },
+];
+
+export const offTheClock = [
+  'I started college as a mechanical engineering and music major on a saxophone scholarship. A required Arduino class in intro engineering is what pulled me into CS.',
+  'I bartended through school and after. It’s still the best training I’ve had for running a meeting.',
+  'I built a computer-vision model to identify Disney pins.',
+  'My homelab is almost certainly over-engineered for one household. That’s the point.',
 ];
 
 export const writing = [
