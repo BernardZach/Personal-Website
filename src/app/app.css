@@ -103,6 +103,26 @@ h3 { font-size: 1.05rem; margin: 0; }
 .facts { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
 .facts li { background: var(--surface); border: 1px dashed var(--line); border-radius: var(--radius); padding: 14px 16px; color: var(--muted); }
 .contact-line { font-size: 1.15rem; }
+
+.posts { display: grid; gap: 16px; }
+.post-card { display: block; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; color: var(--text); text-decoration: none; transition: transform .2s ease, border-color .2s ease; }
+.post-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.post-card h3 { font-size: 1.15rem; margin: 6px 0 8px; line-height: 1.35; }
+.post-card p:not(.kicker) { color: var(--muted); margin: 0 0 10px; }
+.read-more { font-family: var(--mono); font-size: 0.85rem; color: var(--accent); }
+
+.topbar-post { justify-content: space-between; }
+.back { color: var(--text); text-decoration: none; font-weight: 600; }
+.back:hover { color: var(--accent); }
+.post { max-width: 720px; padding-top: 56px; padding-bottom: 24px; }
+.post-title { font-size: clamp(1.8rem, 4.5vw, 2.5rem); line-height: 1.15; margin: 10px 0 32px; }
+.prose { font-size: 1.07rem; line-height: 1.75; }
+.prose h2 { font-size: 1.35rem; margin: 44px 0 12px; line-height: 1.3; }
+.prose p, .prose ul, .prose ol { margin: 0 0 18px; }
+.prose li { margin: 6px 0; }
+.prose strong { color: var(--text); }
+.prose code { font-family: var(--mono); font-size: 0.9em; background: color-mix(in srgb, var(--accent) 10%, transparent); padding: 1px 6px; border-radius: 6px; }
+.post-end { margin-top: 40px; padding-top: 20px; border-top: 1px dashed var(--line); color: var(--muted); }
 .footer { padding: 32px 24px 48px; color: var(--muted); font-size: 0.85rem; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .egg { font-family: var(--mono); opacity: 0.35; letter-spacing: 0.1em; cursor: help; transition: opacity .2s; }
 .egg:hover { opacity: 0.9; }

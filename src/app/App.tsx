@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import AsciiSaturn from './AsciiSaturn';
 import Starfield from './Starfield';
+import { formatDate, posts, readingMinutes } from './posts';
 import {
   about, education, experience, featured, offTheClock, profile, projects, type Project,
 } from './content';
@@ -9,6 +10,7 @@ const nav = [
   { href: '#about', label: 'About' },
   { href: '#work', label: 'Work' },
   { href: '#projects', label: 'Projects' },
+  { href: '#writing', label: 'Writing' },
   { href: '#contact', label: 'Contact' },
 ];
 
@@ -151,8 +153,22 @@ export default function App() {
             </ul>
           </section>
 
+          <section id="writing">
+            <SectionTitle n="05">Writing</SectionTitle>
+            <div className="posts">
+              {posts.map((p) => (
+                <a key={p.slug} className="post-card" href={`/writing/${p.slug}/`}>
+                  <p className="kicker">{formatDate(p.date)} · {readingMinutes(p.body)} min read</p>
+                  <h3>{p.title}</h3>
+                  <p>{p.summary}</p>
+                  <span className="read-more">Read →</span>
+                </a>
+              ))}
+            </div>
+          </section>
+
           <section id="contact">
-            <SectionTitle n="05">Contact</SectionTitle>
+            <SectionTitle n="06">Contact</SectionTitle>
             <p className="contact-line">
               Say hi at <a href={`mailto:${profile.email}`}>{profile.email}</a> or on{' '}
               <a href={profile.links.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>.
