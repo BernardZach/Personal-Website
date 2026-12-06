@@ -3,7 +3,6 @@
 Personal portfolio site, built with React, TypeScript, and Vite and deployed on Vercel.
 
 - **Portfolio** (`index.html` → `src/app/`): a single-page React app. All copy lives in `src/app/content.ts`, so content updates don't touch layout code.
-- **Blog** (`blog/`, `blog-post1/`): standalone pages that share `src/scripts/components.js` and `src/styles/main.css`.
 - **Indie site** (`personal/`): a separate retro-styled site with its own workflow. See `personal/README.md`.
 
 ## Develop

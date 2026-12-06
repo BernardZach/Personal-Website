@@ -134,10 +134,6 @@ export const offTheClock = [
   'My homelab is almost certainly over-engineered for one household. That’s the point.',
 ];
 
-export const writing = [
-  { title: 'McMaster-Carr: A Masterclass in Web Performance', href: '/blog-post1' },
-];
-
 export const education = {
   school: 'University of Kentucky',
   degree: 'B.S. Computer Science',

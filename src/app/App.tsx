@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import AsciiSaturn from './AsciiSaturn';
 import Starfield from './Starfield';
 import {
-  about, education, experience, featured, offTheClock, profile, projects, writing, type Project,
+  about, education, experience, featured, offTheClock, profile, projects, type Project,
 } from './content';
 
 const nav = [
@@ -151,15 +151,8 @@ export default function App() {
             </ul>
           </section>
 
-          <section id="writing">
-            <SectionTitle n="05">Writing</SectionTitle>
-            <ul className="writing">
-              {writing.map((w) => <li key={w.href}><a href={w.href}>{w.title}</a></li>)}
-            </ul>
-          </section>
-
           <section id="contact">
-            <SectionTitle n="06">Contact</SectionTitle>
+            <SectionTitle n="05">Contact</SectionTitle>
             <p className="contact-line">
               Say hi at <a href={`mailto:${profile.email}`}>{profile.email}</a> or on{' '}
               <a href={profile.links.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>.

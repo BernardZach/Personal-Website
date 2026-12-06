@@ -10,8 +10,6 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: 'index.html',
-        blog: './blog/index.html',
-        weddingblog: './blog-post1/index.html',
       },
     },
   },

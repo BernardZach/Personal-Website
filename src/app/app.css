@@ -102,7 +102,6 @@ h3 { font-size: 1.05rem; margin: 0; }
 
 .facts { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
 .facts li { background: var(--surface); border: 1px dashed var(--line); border-radius: var(--radius); padding: 14px 16px; color: var(--muted); }
-.writing { padding-left: 20px; margin: 0; }
 .contact-line { font-size: 1.15rem; }
 .footer { padding: 32px 24px 48px; color: var(--muted); font-size: 0.85rem; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .egg { font-family: var(--mono); opacity: 0.35; letter-spacing: 0.1em; cursor: help; transition: opacity .2s; }
