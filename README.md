@@ -18,3 +18,7 @@ npm run preview   # serve the production build locally
 ## Deploy
 
 Pushing to `main` deploys to production through Vercel's Git integration. Other branches get preview URLs.
+
+## Credits
+
+The hero planet is the "Ringed Gas Giant" piece from [ascii-magic-art](https://www.ascii-magic.com/ascii) (MIT License, Copyright (c) 2026 ASCII Magic), recoloured and rendered as halftone dots.
